@@ -692,7 +692,7 @@ fn main() {
     application().with_assets(AppAssets).run(|cx| {
         init(cx);
         let options = WindowOptions {
-            window_bounds: Some(WindowBounds::centered(size(px(1180.), px(800.)), cx)),
+            window_bounds: Some(WindowBounds::centered(None, size(px(1180.), px(800.)), cx)),
             window_min_size: Some(size(px(900.), px(600.))),
             window_decorations: Some(WindowDecorations::Client),
             ..TitleBar::window_options()
@@ -715,7 +715,7 @@ fn main() {
                 view
             })
         })
-        .expect("failed to open window");
+        .detach_and_log_err(cx);
         cx.activate(true);
     });
 }
