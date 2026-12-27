@@ -31,7 +31,7 @@ directories = "6"
 crossbeam-channel = "0.5"
 rayon = "1"
 ctrlc = "3"
-gpui-kit = "0.10"
+gpui-kit = "1.0"
 ratatui = "0.30"
 crossterm = "0.29"
 
